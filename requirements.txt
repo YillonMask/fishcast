@@ -1,0 +1,9 @@
+# Python 3.9+ required.
+# Install into a venv that lives OUTSIDE any cloud-synced folder (OneDrive,
+# iCloud Drive, Dropbox) — small-file syncing breaks Python imports.
+#
+#   python3 -m venv ~/.venvs/fishcast
+#   source ~/.venvs/fishcast/bin/activate
+#   pip install -r requirements.txt
+
+fish-audio-sdk>=1.0.0
