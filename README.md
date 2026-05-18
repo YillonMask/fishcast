@@ -1,5 +1,7 @@
 # 🐟 fishcast
 
+**English** · [中文](./README.zh-CN.md)
+
 > Turn your daily news briefing into a podcast, automatically. Markdown in,
 > AI-voiced MP3 + a clean static site out. Built around [Fish Audio][fish]
 > for the TTS layer — works especially well for Chinese / English
